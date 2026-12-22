@@ -37,4 +37,8 @@ Tests: `python3 -m unittest discover -s scripts`.
 
 ## Licence
 
-MIT, see `LICENSE`. The profile text is © Romain Nicod.
+The code is under the [GNU Affero General Public License, version 3](LICENSE)
+(AGPL-3.0-only, version 3 only). The profile text and the documents are under
+[CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Which file is in which class, the
+credit to keep and what earlier versions stay under are written in
+[`NOTICE`](NOTICE). The profile text is © Romain Nicod.
