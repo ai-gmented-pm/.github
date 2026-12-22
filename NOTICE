@@ -1,0 +1,78 @@
+ai-gmented-pm/.github
+Copyright (c) 2026 Romain Nicod
+
+TWO LICENCES
+------------
+The code is licensed under the GNU Affero General Public License, version 3
+(AGPL-3.0-only). The full text is in LICENSE. The identifier is the SPDX one:
+version 3 only, not any later version. As sole author, the owner keeps the
+terms, and a later version of the licence is never applied without his
+decision.
+
+The method, the documents, the templates and the agents are licensed under
+the Creative Commons Attribution-ShareAlike 4.0 International License
+(CC BY-SA 4.0). The legal code is in LICENSES/CC-BY-SA-4.0.txt, and a summary
+is at https://creativecommons.org/licenses/by-sa/4.0/
+
+Each tracked file is in exactly one class. The rule is the block below: a
+path is a shell-style pattern in which `*` also crosses a slash, and every
+tracked file matches exactly one line. There is no default class. No
+executable and no file of source code (.py, .rb, .sh, .js) is ever in the
+CC BY-SA class. A file under a third party's licence is labelled with that
+licence, and THIRD-PARTY MATERIAL below names it.
+
+```licence-classes
+CC-BY-SA-4.0 README.md
+CC-BY-SA-4.0 AGENTS.md
+CC-BY-SA-4.0 CLAUDE.md
+CC-BY-SA-4.0 NOTICE
+CC-BY-SA-4.0 profile/README.md
+AGPL-3.0-only LICENSE
+AGPL-3.0-only LICENSES/CC-BY-SA-4.0.txt
+AGPL-3.0-only .gitignore
+AGPL-3.0-only .github/workflows/*
+AGPL-3.0-only scripts/*
+```
+
+WHAT THE LICENCES PROTECT
+-------------------------
+Reciprocity: whoever shares a modified generator or profile text shares it on the same terms,
+and under the AGPL that includes offering it to users over a network. The
+same holds for adapted documents and templates under CC BY-SA 4.0.
+
+WHAT THEY DO NOT PROTECT
+------------------------
+Reading by an AI. A licence does not stop a model from reading public text,
+and nothing here pretends otherwise.
+
+PUBLICATION
+-----------
+The work is shared by stages, through the stage gates: a part is published
+when its gate is passed, not before.
+
+CREDIT
+------
+Both licences ask for credit. It is satisfied by keeping a line such as:
+
+  Based on ai-gmented-pm/.github by Romain Nicod
+  (https://github.com/ai-gmented-pm/.github), licensed under AGPL-3.0-only (code)
+  and CC BY-SA 4.0 (method and documents).
+
+Keep it where a reader will see it: in the README of the work that reuses
+this one, or in the file itself. A credit buried in a commit message does
+not satisfy the licence.
+
+If you modify this work, say so, so that nobody attributes your changes to
+the original.
+
+THIRD-PARTY MATERIAL
+--------------------
+None.
+
+EARLIER VERSIONS
+----------------
+Every version of this repository up to and including commit 42ba366fd8949b1e8a4a19b62e67d7e4156afc1c
+(2026-12-21) is licensed under MIT as released, and stays under it: an
+open licence is not withdrawn from a copy already received. The terms of this
+NOTICE start at the commit that relicenses the repository to AGPL-3.0-only and
+CC BY-SA 4.0 (decision of 08/11/2026), and apply from that commit on.
